@@ -1,0 +1,16 @@
+{
+  "name": "dots-and-boxes-competition-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dots and Boxes competition bot based on zhaouv/pencil.",
+  "scripts": {
+    "test": "node tests/ts_cases.js && node tools/aivsai.js -1 ro -2 ok -n 1 -s --seed 123",
+    "test:cases": "node tests/ts_cases.js",
+    "test:smoke": "node tools/aivsai.js -1 ro -2 ok -n 1 -s --seed 123",
+    "selfplay:baseline": "node tools/aivsai.js -1 ro -2 ok -n 100 -s --seed 123"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}

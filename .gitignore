@@ -1,0 +1,8 @@
+node_modules/
+.research/
+dist/release/
+dist/backup/
+records/*.json
+records/*.jsonl
+records/*.html
+*.log
